@@ -1,0 +1,50 @@
+===============================
+ SYSTEM INFORMATION
+===============================
+parrot
+Linux parrot 6.12.32-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.32-1parrot1 (2025-06-27) x86_64 GNU/Linux
+ 18:47:31 up  3:15,  1 user,  load average: 1.66, 1.04, 0.85
+
+===============================
+ CPU & MEMORY
+===============================
+CPU Load:
+ 18:47:31 up  3:15,  1 user,  load average: 1.66, 1.04, 0.85
+
+Memory Usage:
+               total       usado       libre  compartido   búf/caché   disponible
+Mem:           3.8Gi       2.1Gi       485Mi        35Mi       1.6Gi       1.7Gi
+Inter:            0B          0B          0B
+
+===============================
+ DISK USAGE
+===============================
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+udev             1.9G      0  1.9G   0% /dev
+tmpfs            393M   964K  392M   1% /run
+/dev/sda1         20G    15G  4.6G  77% /
+tmpfs            2.0G    84K  2.0G   1% /dev/shm
+tmpfs            5.0M   8.0K  5.0M   1% /run/lock
+/dev/sda1         20G    15G  4.6G  77% /home
+tmpfs            393M   120K  393M   1% /run/user/1000
+
+===============================
+ USERS & LOGINS
+===============================
+Currently logged users:
+kevinp   tty7         2025-12-23 15:33 (:0)
+
+Last logins:
+kevinp   tty7         Tue Dec 23 15:33   still logged in    :0
+reboot   system boot  Tue Dec 23 15:32   still running      6.12.32-amd64
+kevinp   tty7         Sat Dec 20 11:29 - 22:23  (10:53)     :0
+reboot   system boot  Sat Dec 20 11:29 - 22:23  (10:53)     6.12.32-amd64
+kevinp   tty7         Fri Dec 19 14:59 - crash  (20:30)     :0
+
+===============================
+ SERVICES STATUS
+===============================
+ssh: INACTIVE
+cron: ACTIVE
+
+Audit completed at mar 23 dic 2025 18:47:31 CST
